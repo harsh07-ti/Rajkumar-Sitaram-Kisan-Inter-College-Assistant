@@ -1,0 +1,6 @@
+{
+  "name": "School Management System",
+  "description": "Mobile-friendly school management system with Admin, Teacher, and Student panels using Firebase Realtime Database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
